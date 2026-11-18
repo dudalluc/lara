@@ -1,0 +1,358 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073b5c">
+  <meta name="description" content="Conheça a Escola Estadual Presidente Arthur da Silva Bernardes, em Cerquilho: história, ensino, cursos e informações de contato.">
+  <title>Escola Estadual Presidente Arthur da Silva Bernardes | Cerquilho</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f8f7f2;
+      --ink: #172a3a;
+      --muted: #64717a;
+      --blue: #244f6b;
+      --blue-dark: #17394f;
+      --line: #dce2df;
+      --blue-pale: #eaf0ed;
+      --blue-soft: #f0f2ee;
+      --gold: #83b9d2;
+      --sun: #17658c;
+      --white: #fffefa;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .topbar { position: sticky; z-index: 5; top: 0; height: 78px; display: flex; align-items: center; background: #073b5c; color: white; }
+    .topbar-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; color: white; text-decoration: none; font-size: 12px; font-weight: 700; letter-spacing: .035em; }
+    .brand img { width: 46px; height: 46px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; object-fit: cover; }
+    .brand span { display: block; margin-top: 4px; color: rgba(255,255,255,.72); font-size: 9px; font-weight: 500; letter-spacing: .1em; }
+    nav { display: flex; gap: 26px; align-items: center; }
+    nav a { color: rgba(255,255,255,.86); font-size: 12px; font-weight: 600; text-decoration: none; transition: color .2s ease; }
+    nav a:hover, nav a:focus-visible { color: var(--sun); }
+    .nav-contact { padding: 10px 16px; border: 1px solid rgba(255,255,255,.55); border-radius: 999px; color: white; transition: background .2s ease, color .2s ease; }
+    .nav-contact:hover { background: white; color: #073b5c; }
+    .hero { position: relative; width: 100%; max-width: none; min-height: 420px; display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; gap: 0; margin: 0; padding: 0; overflow: hidden; background: var(--sun); }
+    .hero::before { position: absolute; z-index: 1; top: 0; bottom: 0; left: 0; width: 50%; content: ""; pointer-events: none; background: repeating-radial-gradient(circle at -5% 50%, transparent 0 27px, rgba(255,255,255,.1) 28px 30px); }
+    .hero > div:first-child { position: relative; z-index: 2; align-self: center; padding: 56px 48px 56px max(24px, calc((100vw - 1120px) / 2)); }
+    .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 20px; color: white; font-size: 10px; font-weight: 700; letter-spacing: 1.7px; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 28px; height: 2px; background: var(--gold); }
+    h1, h2, p { margin-top: 0; }
+    h1 { max-width: 560px; margin-bottom: 18px; color: white; font-family: var(--sans); font-size: clamp(38px, 4.2vw, 58px); font-weight: 700; line-height: 1.12; letter-spacing: -.045em; }
+    .hero-copy { max-width: 445px; margin-bottom: 26px; color: rgba(255,255,255,.9); font-size: 14px; line-height: 1.8; }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+    .hero-link { display: inline-flex; align-items: center; gap: 12px; padding: 14px 19px; border: 1px solid white; border-radius: 999px; background: white; color: #073b5c; font-size: 12px; font-weight: 700; text-decoration: none; transition: background .2s ease, transform .2s ease; }
+    .hero-link:hover { background: var(--blue-dark); transform: translateY(-2px); }
+    .hero-link.secondary { border-color: rgba(255,255,255,.65); background: transparent; color: white; }
+    .hero-link.secondary:hover { background: rgba(255,255,255,.12); }
+    .hero-link span { font-size: 17px; }
+    .hero-image { position: relative; z-index: 2; min-height: 420px; overflow: hidden; background: #d6e3f2; }
+    .hero-image::after { position: absolute; content: ""; inset: 60% 0 0; background: linear-gradient(transparent, rgba(15, 37, 50, .36)); }
+    .hero-image img { position: absolute; width: 100%; height: 100%; inset: 0; object-fit: cover; transition: transform .7s ease; }
+    .hero-image:hover img { transform: scale(1.035); }
+    .image-caption { position: absolute; z-index: 1; right: 18px; bottom: 18px; padding: 9px 12px; border: 1px solid rgba(255,255,255,.45); background: rgba(255, 254, 250, .94); color: var(--blue-dark); font-size: 10px; font-weight: 700; letter-spacing: .04em; }
+    .facts { border-block: 1px solid var(--line); background: var(--white); }
+    .facts-inner { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .fact { padding: 25px 28px 25px 0; }
+    .fact + .fact { padding-left: 28px; border-left: 1px solid var(--line); }
+    .fact-label { display: block; margin-bottom: 8px; color: var(--muted); font-size: 9px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; }
+    .fact-value { font-family: var(--serif); font-size: 21px; }
+    .section { padding-block: 104px; }
+    .about { display: grid; grid-template-columns: .75fr 1.25fr; gap: 12%; }
+    .section-index { margin: 6px 0 18px; color: var(--blue); font-size: 9px; font-weight: 700; letter-spacing: 1.6px; }
+    h2 { max-width: 520px; margin-bottom: 20px; font-family: var(--serif); font-size: clamp(32px, 4vw, 46px); font-weight: 500; line-height: 1.13; letter-spacing: -.025em; }
+    .about-copy { max-width: 600px; color: var(--muted); font-size: 15px; line-height: 1.85; }
+    .about-copy p:last-child { margin-bottom: 0; }
+    .photo-row { display: grid; gap: 18px; }
+    .photo-row.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .photo-row.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .photo-row figure { overflow: hidden; margin: 0; border: 1px solid var(--line); background: var(--white); box-shadow: 0 8px 24px rgba(23, 57, 79, .06); }
+    .photo-row img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .45s ease; }
+    .photo-row figure:hover img { transform: scale(1.035); }
+    .photo-row figcaption { padding: 11px 14px; color: var(--muted); font-size: 11px; font-weight: 600; }
+    .photo-break { padding-bottom: 76px; }
+    .photo-break.compact { padding-top: 0; }
+    .history { padding-block: 88px; background: var(--blue-pale); }
+    .history-inner { display: grid; grid-template-columns: .75fr 1.25fr; gap: 12%; }
+    .timeline { border-top: 1px solid #cbd6d1; }
+    .timeline-item { display: grid; grid-template-columns: 82px 1fr; gap: 20px; padding: 20px 0; border-bottom: 1px solid #cbd6d1; }
+    .timeline-year { color: var(--blue); font-family: var(--serif); font-size: 23px; }
+    .timeline-item p { margin: 2px 0 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+    .courses { padding-block: 92px; }
+    .course-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 34px; }
+    .course { min-height: 190px; padding: 25px; border: 1px solid var(--line); border-top: 3px solid var(--gold); background: var(--white); box-shadow: 0 8px 24px rgba(23, 57, 79, .04); transition: transform .2s ease, box-shadow .2s ease; }
+    .course:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(23, 57, 79, .1); }
+    .course h3 { margin: 0 0 12px; font-family: var(--serif); font-size: 23px; font-weight: 500; line-height: 1.25; }
+    .course p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
+    .skills { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 24px 0 0; padding: 0; list-style: none; color: var(--muted); font-size: 12px; }
+    .skills li::before { content: "+"; margin-right: 7px; color: var(--gold); font-weight: 700; }
+    .enrollment { padding-block: 76px; background: var(--blue-soft); }
+    .enrollment-intro { max-width: 680px; margin-bottom: 28px; color: var(--muted); font-size: 14px; line-height: 1.75; }
+    .enrollment-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .enrollment-card { padding: 26px; border: 1px solid var(--line); border-radius: 3px; background: var(--white); box-shadow: 0 8px 24px rgba(23, 57, 79, .035); }
+    .enrollment-card h3 { margin: 0 0 12px; font-family: var(--serif); font-size: 23px; font-weight: 500; }
+    .enrollment-card p, .enrollment-card li { color: var(--muted); font-size: 13px; line-height: 1.75; }
+    .enrollment-card p:last-child, .enrollment-card ul:last-child { margin-bottom: 0; }
+    .enrollment-card ul { margin: 0; padding-left: 20px; }
+    .enrollment-card a { color: var(--blue-dark); font-weight: 600; }
+    .enrollment-card .hero-link { color: white; }
+    .spaces { padding-block: 88px; background: var(--blue-pale); }
+    .space-list { display: grid; grid-template-columns: repeat(5, 1fr); margin-top: 32px; border-top: 1px solid #cbd6d1; border-bottom: 1px solid #cbd6d1; }
+    .space-item { padding: 18px 14px 18px 0; font-family: var(--serif); font-size: 17px; }
+    .space-item + .space-item { padding-left: 14px; border-left: 1px solid #cbd6d1; }
+    .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 38px; }
+    .gallery figure { overflow: hidden; margin: 0; border: 1px solid #dce2df; border-radius: 3px; background: var(--white); box-shadow: 0 6px 20px rgba(23, 57, 79, .06); transition: transform .2s ease, box-shadow .2s ease; }
+    .gallery figure:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(23, 57, 79, .13); }
+    .gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .45s ease; }
+    .gallery figure:hover img { transform: scale(1.035); }
+    .gallery figcaption { padding: 12px 14px; color: var(--muted); font-size: 11px; font-weight: 600; }
+    .details { padding-block: 84px; background: var(--blue-soft); }
+    .details-heading { display: flex; justify-content: space-between; align-items: end; gap: 28px; margin-bottom: 34px; }
+    .details-heading h2 { margin-bottom: 0; }
+    .details-heading p { max-width: 340px; margin-bottom: 5px; color: var(--muted); font-size: 13px; line-height: 1.65; }
+    .detail-list { border-top: 1px solid #cbd6d1; }
+    .detail-row { display: grid; grid-template-columns: .75fr 1.25fr; gap: 24px; padding: 20px 0; border-bottom: 1px solid #cbd6d1; }
+    .detail-row dt { font-size: 13px; font-weight: 600; }
+    .detail-row dd { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.65; }
+    .detail-row a { color: var(--blue-dark); }
+    .map-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 26px; color: var(--blue); font-size: 13px; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    .closing { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 42px; }
+    .closing p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+    footer { border-top: 1px solid var(--line); background: var(--white); }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; padding-block: 22px; color: var(--muted); font-size: 10px; }
+    @media (min-width: 721px) and (max-width: 900px) {
+      nav { gap: 14px; }
+      nav a { font-size: 11px; }
+      .brand { font-size: 11px; }
+    }
+    @media (max-width: 720px) {
+      .wrap { width: min(100% - 36px, 540px); }
+      .topbar { position: relative; height: auto; min-height: 68px; }
+      .topbar-inner { align-items: flex-start; flex-direction: column; gap: 12px; padding-block: 14px; }
+      nav { width: 100%; justify-content: flex-start; flex-wrap: wrap; gap: 10px 14px; }
+      nav a { font-size: 11px; }
+      .nav-contact { padding: 8px 10px; }
+      .hero { min-height: auto; grid-template-columns: 1fr; }
+      .hero::before { width: 100%; opacity: .55; }
+      .hero > div:first-child { padding: 48px 24px; }
+      h1 { font-size: clamp(38px, 10vw, 50px); }
+      .hero-image { min-height: 300px; }
+      .facts-inner { grid-template-columns: 1fr; }
+      .fact, .fact + .fact { padding: 16px 0; border-left: 0; }
+      .fact + .fact { border-top: 1px solid var(--line); }
+      .fact-value { font-size: 18px; }
+      .section { padding-block: 68px; }
+      .about, .history-inner { grid-template-columns: 1fr; gap: 8px; }
+      .photo-break { padding-bottom: 50px; }
+      .photo-row { gap: 12px; }
+      .photo-row.three, .photo-row.two { grid-template-columns: 1fr; }
+      .photo-row img { aspect-ratio: 16 / 10; }
+      .photo-row figcaption { padding: 9px; font-size: 10px; }
+      .history, .courses, .spaces, .enrollment, .details { padding-block: 60px; }
+      .course-list { grid-template-columns: 1fr; gap: 12px; }
+      .course { min-height: auto; padding: 22px; }
+      .enrollment-grid { grid-template-columns: 1fr; }
+      .enrollment-card { padding: 20px; }
+      .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 26px; }
+      .gallery figcaption { padding: 9px; font-size: 11px; }
+      .space-list { grid-template-columns: 1fr 1fr; }
+      .space-item, .space-item + .space-item { padding: 14px 8px 14px 0; border-left: 0; }
+      .space-item:nth-child(even) { padding-left: 12px; border-left: 1px solid #cbd6d1; }
+      .details-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
+      .detail-row { grid-template-columns: 1fr; gap: 6px; }
+      .closing { align-items: flex-start; flex-direction: column; padding-block: 28px; }
+      .footer-inner { flex-direction: column; gap: 6px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#inicio">
+        <img src="imagens/galeria/monograma-bernardes.jpeg" alt="Símbolo da Escola Estadual Presidente Arthur da Silva Bernardes">
+        <div>ESCOLA ESTADUAL<span>PRESIDENTE ARTHUR DA SILVA BERNARDES · CERQUILHO</span></div>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#historia">História</a>
+        <a href="#ensino">Ensino</a>
+        <a href="#matricula">Matrícula</a>
+        <a href="#ambientes">Ambientes</a>
+        <a class="nav-contact" href="#contato">Localização</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="wrap hero" id="inicio">
+      <div>
+        <p class="eyebrow">Escola Estadual · Cerquilho</p>
+        <h1>Educação para transformar o futuro.</h1>
+        <p class="hero-copy">Conhecimento, formação e novas oportunidades para os jovens de Cerquilho. Conheça a Escola Estadual Presidente Arthur da Silva Bernardes.</p>
+        <div class="hero-actions">
+          <a class="hero-link" href="#matricula">Informações de matrícula <span aria-hidden="true">↗</span></a>
+          <a class="hero-link secondary" href="#sobre">Conheça a escola <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="imagens/galeria/patio.jpeg" alt="Pátio coberto da Escola Estadual Presidente Arthur da Silva Bernardes" fetchpriority="high">
+        <span class="image-caption">Pátio da escola</span>
+      </div>
+    </section>
+    <section class="facts" aria-label="Resumo">
+      <div class="wrap facts-inner">
+        <div class="fact"><span class="fact-label">Rede de ensino</span><span class="fact-value">Pública estadual</span></div>
+        <div class="fact"><span class="fact-label">Ensino oferecido</span><span class="fact-value">Ensino Médio</span></div>
+        <div class="fact"><span class="fact-label">Desde</span><span class="fact-value">28 de novembro de 1958</span></div>
+      </div>
+    </section>
+    <section class="wrap section about" id="sobre">
+      <div>
+        <p class="section-index">01 / SOBRE</p>
+        <h2>Educação, conhecimento e oportunidades.</h2>
+      </div>
+      <div class="about-copy">
+        <p>A Escola Estadual Presidente Arthur da Silva Bernardes é uma instituição pública de ensino localizada em Cerquilho, São Paulo. Faz parte da história da educação do município e contribui para a formação dos estudantes, preparando-os para novos desafios acadêmicos, profissionais e pessoais.</p>
+        <p>Seu objetivo é valorizar a educação, incentivar o conhecimento e proporcionar oportunidades de aprendizagem aos alunos.</p>
+      </div>
+    </section>
+    <section class="wrap photo-break" aria-label="Conheça os ambientes da escola">
+      <div class="photo-row three">
+        <figure><img src="imagens/galeria/e.jpeg" alt="Sala com mesas, cadeiras, livros e materiais escolares" loading="lazy"><figcaption>Espaço de estudos</figcaption></figure>
+        <figure><img src="imagens/galeria/i.jpeg" alt="Área externa da escola com árvores e quadra coberta ao fundo" loading="lazy"><figcaption>Área externa</figcaption></figure>
+        <figure><img src="imagens/galeria/f.jpeg" alt="Jardim arborizado da escola" loading="lazy"><figcaption>Jardim da escola</figcaption></figure>
+      </div>
+    </section>
+    <section class="history" id="historia">
+      <div class="wrap history-inner">
+        <div><p class="section-index">02 / TRAJETÓRIA</p><h2>Uma história que acompanha Cerquilho.</h2></div>
+        <div class="timeline" aria-label="História da escola">
+          <div class="timeline-item"><span class="timeline-year">1958</span><p>Criada em 28 de novembro como Ginásio Estadual de Cerquilho.</p></div>
+          <div class="timeline-item"><span class="timeline-year">1963</span><p>Passou a se chamar Ginásio Estadual Presidente Arthur da Silva Bernardes.</p></div>
+          <div class="timeline-item"><span class="timeline-year">1970</span><p>Passou a ser denominada Escola Estadual.</p></div>
+          <div class="timeline-item"><span class="timeline-year">1999</span><p>Recebeu a denominação atual: Escola Estadual Presidente Arthur da Silva Bernardes.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap courses" id="ensino">
+      <p class="section-index">03 / FORMAÇÃO</p>
+      <h2>Aprender, desenvolver, escolher caminhos.</h2>
+      <div class="about-copy"><p>O Ensino Médio aprofunda conhecimentos em diferentes áreas, fortalece a autonomia e o pensamento crítico e prepara os estudantes para continuar os estudos e ingressar no mundo do trabalho.</p></div>
+      <ul class="skills">
+        <li>Conhecimentos acadêmicos</li><li>Pensamento crítico</li><li>Criatividade e comunicação</li><li>Responsabilidade e autonomia</li><li>Preparação para o futuro profissional</li>
+      </ul>
+      <div class="course-list" style="margin-top: 34px">
+        <article class="course"><h3>Desenvolvimento de Sistemas</h3><p>Conceitos de programação, criação de sites, desenvolvimento de softwares e soluções tecnológicas.</p></article>
+        <article class="course"><h3>Vendas</h3><p>Comunicação, atendimento ao cliente, negociação e técnicas de vendas.</p></article>
+        <article class="course"><h3>Administração</h3><p>Fundamentos de gestão, organização de empresas, planejamento e rotinas administrativas.</p></article>
+      </div>
+    </section>
+    <section class="wrap photo-break compact" aria-label="Espaços de aprendizagem e convivência">
+      <div class="photo-row two">
+        <figure><img src="imagens/galeria/m.jpeg" alt="Sala de ciências com modelos didáticos e bancadas" loading="lazy"><figcaption>Aprendizagem em ciências</figcaption></figure>
+        <figure><img src="imagens/galeria/k.jpeg" alt="Refeitório com mesas e bancos" loading="lazy"><figcaption>Espaço de convivência</figcaption></figure>
+      </div>
+    </section>
+    <section class="enrollment" id="matricula">
+      <div class="wrap">
+        <p class="section-index">04 / MATRÍCULA</p>
+        <h2>Como realizar a matrícula?</h2>
+        <p class="enrollment-intro">A inscrição para novos estudantes pode ser feita pela internet, pela Secretaria Escolar Digital (SED), ou presencialmente em uma escola estadual ou unidade do Poupatempo.</p>
+        <div class="enrollment-grid">
+          <article class="enrollment-card">
+            <h3>Faça a inscrição</h3>
+            <p>Acesse a <a href="https://sed.educacao.sp.gov.br/" target="_blank" rel="noopener noreferrer">Secretaria Escolar Digital (SED) <span aria-hidden="true">↗</span></a> ou procure uma escola estadual ou unidade do Poupatempo.</p>
+            <p>O encaminhamento considera o endereço informado no cadastro e a disponibilidade de vagas.</p>
+          </article>
+          <article class="enrollment-card">
+            <h3>Documentos recomendados</h3>
+            <ul>
+              <li>RG e CPF do estudante;</li>
+              <li>Certidão de nascimento;</li>
+              <li>RG e CPF do responsável, quando aplicável;</li>
+              <li>Comprovante de residência atualizado;</li>
+              <li>Histórico escolar ou declaração da escola anterior;</li>
+              <li>Carteira de vacinação.</li>
+            </ul>
+            <p>A escola poderá informar se são necessários outros documentos.</p>
+          </article>
+          <article class="enrollment-card">
+            <h3>Quem precisa se matricular?</h3>
+            <ul>
+              <li>Novos estudantes devem realizar a inscrição na rede estadual.</li>
+              <li>Estudantes que vêm de outra escola podem solicitar transferência, conforme as regras e a disponibilidade de vagas.</li>
+              <li>Para estudantes já matriculados na rede estadual, a matrícula para o ano seguinte pode ser realizada automaticamente, conforme as regras da Secretaria da Educação.</li>
+            </ul>
+          </article>
+          <article class="enrollment-card">
+            <h3>Orientações importantes</h3>
+            <p>Para menores de 18 anos, a inscrição deve ser realizada com a participação dos pais ou responsáveis, conforme o procedimento aplicável.</p>
+            <p>Ficou com dúvidas? Entre em contato com a secretaria da escola para confirmar documentos exigidos, prazos, disponibilidade de vagas e orientações para matrícula.</p>
+            <a class="hero-link" href="tel:+551532841030">Ligar para a escola <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="spaces" id="ambientes">
+      <div class="wrap">
+        <p class="section-index">05 / AMBIENTES</p>
+        <h2>Espaços para aprender e conviver.</h2>
+        <div class="space-list">
+          <div class="space-item">Salas de aula</div><div class="space-item">Biblioteca e leitura</div><div class="space-item">Quadra esportiva</div><div class="space-item">Pátio escolar</div><div class="space-item">Laboratório de informática</div>
+        </div>
+        <div class="gallery" aria-label="Galeria de fotos da escola">
+          <figure><img src="imagens/galeria/a.jpeg" alt="Corredor com guichê de atendimento da secretaria" loading="lazy"><figcaption>Secretaria</figcaption></figure>
+          <figure><img src="imagens/galeria/corredor.jpeg" alt="Corredor escolar com murais de avisos" loading="lazy"><figcaption>Corredor</figcaption></figure>
+          <figure><img src="imagens/galeria/j.jpeg" alt="Salão escolar com palco e mesas" loading="lazy"><figcaption>Salão escolar</figcaption></figure>
+          <figure><img src="imagens/galeria/l.jpeg" alt="Corredor interno com portas de salas de aula" loading="lazy"><figcaption>Corredor das salas</figcaption></figure>
+          <figure><img src="imagens/galeria/n.jpeg" alt="Patamar interno junto à escada da escola" loading="lazy"><figcaption>Escadaria</figcaption></figure>
+          <figure><img src="imagens/galeria/o.jpeg" alt="Escadaria interna da escola" loading="lazy"><figcaption>Escadaria</figcaption></figure>
+          <figure><img src="imagens/galeria/p.jpeg" alt="Entrada interna da escola, com portas de vidro e acesso à escada" loading="lazy"><figcaption>Entrada</figcaption></figure>
+          <figure><img src="imagens/galeria/q.jpeg" alt="Corredor interno com piso vermelho e extintor de incêndio" loading="lazy"><figcaption>Corredor</figcaption></figure>
+          <figure><img src="imagens/galeria/r.jpeg" alt="Porta de vidro decorada em corredor da escola" loading="lazy"><figcaption>Detalhes da escola</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section class="details" id="informacoes">
+      <div class="wrap">
+        <div class="details-heading">
+          <div><p class="section-index">06 / CONTATO</p><h2>Informações da unidade</h2></div>
+          <p>Entre em contato para confirmar horários, matrículas e atendimento.</p>
+        </div>
+        <dl class="detail-list">
+          <div class="detail-row"><dt>Endereço</dt><dd>Avenida Presidente Washington Luiz, 478, Centro, Cerquilho – SP</dd></div>
+          <div class="detail-row"><dt>Telefone</dt><dd><a href="tel:+551532841030">(15) 3284-1030</a></dd></div>
+          <div class="detail-row"><dt>E-mail</dt><dd><a href="mailto:E016664A@EDUCACAO.SP.GOV.BR">E016664A@EDUCACAO.SP.GOV.BR</a></dd></div>
+          <div class="detail-row"><dt>Tipo e ensino</dt><dd>Escola pública estadual · Ensino Médio</dd></div>
+          <div class="detail-row"><dt>Horários e matrículas</dt><dd>Consulte a escola para confirmar horários de atendimento, vagas e documentos necessários.</dd></div>
+        </dl>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Presidente+Washington+Luiz%2C+478%2C+Cerquilho%2C+SP" target="_blank" rel="noopener noreferrer">Ver endereço no mapa <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="wrap closing" id="contato">
+      <p>Escola Estadual Presidente Arthur da Silva Bernardes<br>Cerquilho · São Paulo</p>
+      <a class="hero-link" href="tel:+551532841030">Ligar para a escola <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <span>Escola Estadual Presidente Arthur da Silva Bernardes · Cerquilho, SP</span>
+      <span>Informações sujeitas a atualização. Consulte a escola para confirmar atendimento e matrículas.</span>
+    </div>
+  </footer>
+</body>
+</html>
